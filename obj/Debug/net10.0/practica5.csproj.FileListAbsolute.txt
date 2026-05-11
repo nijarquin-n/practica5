@@ -1,0 +1,14 @@
+C:\Users\nijer\Desktop\practicaenclases\practica5\bin\Debug\net10.0\practica5.exe
+C:\Users\nijer\Desktop\practicaenclases\practica5\bin\Debug\net10.0\practica5.deps.json
+C:\Users\nijer\Desktop\practicaenclases\practica5\bin\Debug\net10.0\practica5.runtimeconfig.json
+C:\Users\nijer\Desktop\practicaenclases\practica5\bin\Debug\net10.0\practica5.dll
+C:\Users\nijer\Desktop\practicaenclases\practica5\bin\Debug\net10.0\practica5.pdb
+C:\Users\nijer\Desktop\practicaenclases\practica5\obj\Debug\net10.0\practica5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nijer\Desktop\practicaenclases\practica5\obj\Debug\net10.0\practica5.AssemblyInfoInputs.cache
+C:\Users\nijer\Desktop\practicaenclases\practica5\obj\Debug\net10.0\practica5.AssemblyInfo.cs
+C:\Users\nijer\Desktop\practicaenclases\practica5\obj\Debug\net10.0\practica5.csproj.CoreCompileInputs.cache
+C:\Users\nijer\Desktop\practicaenclases\practica5\obj\Debug\net10.0\practica5.dll
+C:\Users\nijer\Desktop\practicaenclases\practica5\obj\Debug\net10.0\refint\practica5.dll
+C:\Users\nijer\Desktop\practicaenclases\practica5\obj\Debug\net10.0\practica5.pdb
+C:\Users\nijer\Desktop\practicaenclases\practica5\obj\Debug\net10.0\practica5.genruntimeconfig.cache
+C:\Users\nijer\Desktop\practicaenclases\practica5\obj\Debug\net10.0\ref\practica5.dll
